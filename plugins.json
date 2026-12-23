@@ -1,0 +1,24 @@
+[
+    {
+        "iconUrl": "https://www.miruro.cx/favicon.ico",
+        "fileHash": "sha256-5d0bf8caefc601cce4e63f8b1a81b16c12de9924d97a5a3c5ac4833c0a2d84e6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AnanthKrishnaJ/miruro-cloudstream",
+        "fileSize": 48638,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "AnanthKrishnaJ"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "Miruro",
+        "description": "Anime from Miruro with sub and dub options. Downloads depend on the selected source.",
+        "url": "https://raw.githubusercontent.com/AnanthKrishnaJ/miruro-cloudstream/builds/Miruro.cs3",
+        "name": "Miruro"
+    }
+]
