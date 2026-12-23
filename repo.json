@@ -1,0 +1,8 @@
+{
+    "name": "Miruro",
+    "description": "Miruro anime for CloudStream on Android. Maintained by AnanthKrishnaJ.",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/AnanthKrishnaJ/miruro-cloudstream/builds/plugins.json"
+    ]
+}
